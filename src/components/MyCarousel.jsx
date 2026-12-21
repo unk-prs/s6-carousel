@@ -1,6 +1,8 @@
 // data.js içinden data değişkenini import et
 // https://reactstrap.github.io/?path=/docs/components-carousel--carousel adresinde çalışan bir carousel kodu var.
 // Örneği incele ve kullan. İleri ve Geri componentlarının ve fonksiyonlarının nasıl kullanıldığına dikkat et.
+import { data } from "../data";
+import React, { useState } from "react";
 
 export default function MyCarousel() {
   return (

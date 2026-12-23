@@ -1,5 +1,5 @@
 {
-  "stats": "3 passed, 8 failed out of 11",
+  "stats": "9 passed, 2 failed out of 11",
   "tests": [
     {
       "name": "reactstrap ve bootstrap paketleri kurulmuş mu?",
@@ -15,27 +15,27 @@
     },
     {
       "name": "MyCarousel.jsx'de reactstrap Carousel componenti kullanılmış mı?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "MyCarousel.jsx'de reactstrap CarouselCaption componenti kullanılmış mı?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "MyCarousel.jsx'de reactstrap CarouselIndicators componenti kullanılmış mı?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "MyCarousel.jsx'de prev ve next tıklamaları için reactstrap CarouselControl componenti kullanılmış mı?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "App.jsx'de MyCarousel componenti kullanılmış",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "İleri-geri butonları ve aşağıdaki slide sayısı butonları doğru sayıda render ediliyor.",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "Sayfa açıldığında verinin ilk elemanı görüntüleniyor mu?",

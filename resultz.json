@@ -1,17 +1,17 @@
 {
-  "stats": "0 passed, 11 failed out of 11",
+  "stats": "3 passed, 8 failed out of 11",
   "tests": [
     {
       "name": "reactstrap ve bootstrap paketleri kurulmuş mu?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "App.jsx'e bootstrap css'i dokümantasyondaki gibi import edilmiş mi?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "MyCarousel.jsx'de data import edilmiş mi?",
-      "state": "fail"
+      "state": "pass"
     },
     {
       "name": "MyCarousel.jsx'de reactstrap Carousel componenti kullanılmış mı?",

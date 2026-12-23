@@ -48,8 +48,8 @@ export default function MyCarousel() {
           >
             <img src={item.src} alt={item.altText} className="d-block w-100" />
             <CarouselCaption
-              captionHeader={item.header}
-              captionText={item.caption}
+               captionHeader={item.title}
+               captionText={item.caption ?? ""}
             />
           </CarouselItem>
         ))}
